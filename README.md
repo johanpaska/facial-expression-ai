@@ -2,6 +2,7 @@
 
 ![Facial Expression AI Banner](assets/banner.png)
 
+[![CI](https://github.com/johanpaska/facial-expression-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/johanpaska/facial-expression-ai/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.2+-EE4C2C?logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?logo=opencv&logoColor=white)
