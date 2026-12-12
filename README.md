@@ -1,5 +1,7 @@
 # Facial Expression AI — Real-Time Emotion Recognition with PyTorch CNN
 
+![Facial Expression AI Banner](assets/banner.png)
+
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.2+-EE4C2C?logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?logo=opencv&logoColor=white)
