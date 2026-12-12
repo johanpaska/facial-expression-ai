@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset (hindari mengunggah dataset besar ke repositori git)
+data/fer2013/train/
+data/fer2013/test/
+*.zip
+*.tar.gz
+
+# Model checkpoints & weights (kecuali ingin disertakan)
+models/*.pth
+models/*.pt
+
+# Database lokal & wajah tersimpan
+database/*.db
+database/*.sqlite3
+results/saved_faces/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

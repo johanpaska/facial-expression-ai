@@ -1,0 +1,39 @@
+{
+  "num_classes": 7,
+  "emotion_classes": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "class_to_idx": {
+    "angry": 0,
+    "disgust": 1,
+    "fear": 2,
+    "happy": 3,
+    "neutral": 4,
+    "sad": 5,
+    "surprise": 6
+  },
+  "idx_to_class": {
+    "0": "angry",
+    "1": "disgust",
+    "2": "fear",
+    "3": "happy",
+    "4": "neutral",
+    "5": "sad",
+    "6": "surprise"
+  },
+  "display_names": {
+    "angry": "Angry (Marah)",
+    "disgust": "Disgust (Jijik)",
+    "fear": "Fear (Takut)",
+    "happy": "Happy (Senang)",
+    "neutral": "Neutral (Netral)",
+    "sad": "Sad (Sedih)",
+    "surprise": "Surprise (Terkejut)"
+  }
+}
